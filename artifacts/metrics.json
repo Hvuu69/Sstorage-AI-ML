@@ -1,0 +1,118 @@
+{
+  "status": "SUCCESS",
+  "champion_model": "xgboost",
+  "champion_run_id": "xgboost-20261209T144237Z-87fac8",
+  "champion_artifact": "D:\\DAQLK\\ml_service\\artifacts\\champion_bundle.joblib",
+  "train_rows": 170207,
+  "val_rows": 11844,
+  "val_days": 28,
+  "training_period": [
+    "2015-06-21",
+    "2026-11-11"
+  ],
+  "validation_period": [
+    "2016-04-25",
+    "2026-12-09"
+  ],
+  "feature_count": 29,
+  "models": {
+    "lightgbm": {
+      "run_id": "lightgbm-20261209T144237Z-7f95cf",
+      "model_name": "lightgbm",
+      "metrics": {
+        "mae": 14.9211,
+        "rmse": 35.7345,
+        "mape": 52.1057,
+        "wmape": 27.2924
+      },
+      "per_source_metrics": {
+        "demand_forecasting": {
+          "mae": 27.8599,
+          "rmse": 36.51,
+          "mape": 52.2898,
+          "wmape": 32.8064
+        },
+        "favorita": {
+          "mae": 25.5587,
+          "rmse": 62.4866,
+          "mape": 58.9999,
+          "wmape": 22.2797
+        },
+        "m5": {
+          "mae": 8.3189,
+          "rmse": 12.6764,
+          "mape": 44.8342,
+          "wmape": 26.324
+        },
+        "wms_live": {
+          "mae": 1.1207,
+          "rmse": 1.6289,
+          "mape": 87.2128,
+          "wmape": 8212.1063
+        }
+      },
+      "artifact_path": "D:\\DAQLK\\ml_service\\artifacts\\lightgbm_bundle.joblib",
+      "params": {
+        "n_estimators": 300,
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "min_child_samples": 20,
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": -1
+      }
+    },
+    "xgboost": {
+      "run_id": "xgboost-20261209T144237Z-87fac8",
+      "model_name": "xgboost",
+      "metrics": {
+        "mae": 14.8147,
+        "rmse": 35.73,
+        "mape": 50.4147,
+        "wmape": 27.0979
+      },
+      "per_source_metrics": {
+        "demand_forecasting": {
+          "mae": 27.9756,
+          "rmse": 36.5743,
+          "mape": 52.0933,
+          "wmape": 32.9427
+        },
+        "favorita": {
+          "mae": 25.499,
+          "rmse": 62.4559,
+          "mape": 54.0967,
+          "wmape": 22.2277
+        },
+        "m5": {
+          "mae": 8.2778,
+          "rmse": 12.5881,
+          "mape": 44.8605,
+          "wmape": 26.1937
+        },
+        "wms_live": {
+          "mae": 0.7429,
+          "rmse": 1.6309,
+          "mape": 99.1723,
+          "wmape": 5443.3732
+        }
+      },
+      "artifact_path": "D:\\DAQLK\\ml_service\\artifacts\\xgboost_bundle.joblib",
+      "params": {
+        "n_estimators": 300,
+        "learning_rate": 0.05,
+        "max_depth": 7,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+      }
+    }
+  }
+}

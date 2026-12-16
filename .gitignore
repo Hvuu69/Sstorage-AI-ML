@@ -1,0 +1,25 @@
+# Secrets & local environment
+.env
+.env.local
+.env.*.local
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+v/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Large raw datasets & logs
+data/raw/
+*.log
+.DS_Store
+Thumbs.db
